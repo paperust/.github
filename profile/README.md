@@ -41,5 +41,5 @@ and runs in a simulator on a PC.
 - Pictures and network: [paperust-image](https://github.com/paperust/paperust-image) (BMP, JPEG, PNG in little memory),
   [paperust-net](https://github.com/paperust/paperust-net) (HTTP, Calibre, LocalSend, IPP, OPDS, mDNS)
 
-Problems and ideas: [issues of paperust](https://github.com/paperust/paperust/issues). An independent
+Problems and ideas: [issues of paperust](https://github.com/paperust/paperust/issues), or write to [contact@paperust.com](mailto:contact@paperust.com). An independent
 project, not affiliated with Xteink. Licensed under MIT or Apache-2.0.
